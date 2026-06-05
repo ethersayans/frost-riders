@@ -7,3 +7,4 @@
 - 2026-05-30: update contract compiler
 - 2026-05-31: add metadata generation script
 - 2026-05-31: add events for tracking
+- 2026-06-05: configure hardhat network
