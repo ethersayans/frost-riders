@@ -9,3 +9,4 @@
 - 2026-05-31: add events for tracking
 - 2026-06-05: configure hardhat network
 - 2026-06-14: add whitelist merkle verification
+- 2026-06-14: reduce contract size
