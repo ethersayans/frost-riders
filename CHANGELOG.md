@@ -11,3 +11,4 @@
 - 2026-06-14: add whitelist merkle verification
 - 2026-06-14: reduce contract size
 - 2026-06-14: update license headers
+- 2026-06-17: clean up unused imports
